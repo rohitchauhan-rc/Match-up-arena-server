@@ -1,0 +1,12 @@
+export { default as HomePage } from "./HomePage";
+export { default as About } from "./AboutPage";
+export { default as Error } from "./Error";
+export { default as HomePageMinor } from "./HomePageMinor";
+export { default as LearnMore } from "./LearnMore";
+export { default as LoginPage } from "./LoginPage";
+export { default as Register } from "./RegisterPage";
+export { default as Logout } from "./Logout";
+export { default as PlayWithBot } from "./PlayWithBot";
+export { default as UpdateProfile } from "./UpdateProfile";
+export { default as PlayerHistory } from "./PlayerHistory";
+export { default as LeaderBoard } from "./LeaderBoard";
